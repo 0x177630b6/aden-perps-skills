@@ -1,0 +1,11 @@
+# Credentials (never commit)
+config.ini
+config.ini.testnet
+
+# Agent internals
+.agents/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
